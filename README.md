@@ -1,18 +1,94 @@
-# TodoApp
+# Todo App
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.8.
+A modern, feature-rich todo application built with Angular 20. This app helps you stay organized and manage your tasks efficiently with a clean and intuitive user interface.
 
-## Development server
+## Features
 
-To start a local development server, run:
+✨ **Core Functionality**
+- ➕ Add new tasks
+- ✅ Mark tasks as complete/incomplete
+- 🗑️ Delete individual tasks
+- 🧹 Clear all completed tasks at once
 
+📊 **Filtering & Organization**
+- View all tasks
+- Filter by active (incomplete) tasks
+- Filter by completed tasks
+- Active task counter
+
+💾 **Persistence**
+- Automatic save to browser's localStorage
+- Tasks persist across browser sessions
+- No data loss on page refresh
+
+🎨 **User Experience**
+- Clean, modern UI design
+- Empty state messages for better UX
+- Responsive design
+- Accessible with ARIA labels
+
+## Tech Stack
+
+- **Angular 20** - Modern Angular framework
+- **TypeScript** - Type-safe development
+- **Angular Signals** - Reactive state management
+- **LocalStorage API** - Client-side data persistence
+- **CSS** - Custom styling
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js (v18 or higher)
+- npm or yarn
+
+### Installation
+
+1. Clone the repository:
+```bash
+git clone https://github.com/Biruk-Dereje/Todo-list.git
+cd Todo-list
+```
+
+2. Install dependencies:
+```bash
+npm install
+```
+
+3. Start the development server:
 ```bash
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+4. Open your browser and navigate to `http://localhost:4200/`
 
-## Code scaffolding
+The application will automatically reload whenever you modify any of the source files.
+
+## Building for Production
+
+To build the project for production, run:
+
+```bash
+ng build
+```
+
+This will compile your project and store the build artifacts in the `dist/` directory. The production build optimizes your application for performance and speed.
+
+## Project Structure
+
+```
+src/
+├── app/
+│   ├── app.ts          # Main component with todo logic
+│   ├── app.html        # Template
+│   ├── app.css         # Styles
+│   └── app.config.ts   # App configuration
+└── index.html          # Entry point
+```
+
+## Development
+
+### Code Generation
 
 Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
 
@@ -20,40 +96,29 @@ Angular CLI includes powerful code scaffolding tools. To generate a new componen
 ng generate component component-name
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+For a complete list of available schematics, run:
 
 ```bash
 ng generate --help
 ```
 
-## Building
+### Testing
 
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+To execute unit tests with the [Karma](https://karma-runner.github.io) test runner:
 
 ```bash
 ng test
 ```
 
-## Running end-to-end tests
+## License
 
-For end-to-end (e2e) testing, run:
+This project is open source and available under the MIT License.
 
-```bash
-ng e2e
-```
+## Author
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+**Biruk Dereje**
+- GitHub: [@Biruk-Dereje](https://github.com/Biruk-Dereje)
 
-## Additional Resources
+---
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Made with ❤️ using Angular
